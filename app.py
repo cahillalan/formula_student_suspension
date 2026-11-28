@@ -1,4 +1,3 @@
-from turtledemo.clock import jump
 
 import streamlit as st
 import math
