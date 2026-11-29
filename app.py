@@ -13,9 +13,9 @@ col1, col2, col3 = st.columns([1,1,3])
 
 with col1:
     st.header("Upper Ball Joint")
-    xu = st.slider("X Coordinate Upper", 1299.0, 1601.0, 10.0,step = 0.1)
-    yu = st.slider("Y Coordinate Upper", 200.0, 492.0, 10.0,step = 0.1)
-    zu = st.slider("Z Coordinate Upper", -0.22, 500.0, 10.0,step = 0.1)
+    xu = st.slider("X Coordinate Upper", 1299.0, 1601.0,step = 0.1)
+    yu = st.slider("Y Coordinate Upper", 200.0, 492.0, step = 0.1)
+    zu = st.slider("Z Coordinate Upper", -0.22, 500.0, step = 0.1)
 
 with col2:
     st.header("Lower Ball Joint")
