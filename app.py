@@ -19,9 +19,9 @@ with col1:
 
 with col2:
     st.header("Lower Ball Joint")
-    xl = st.slider("X Coordinate Lower", 1299.0, 1601.0, 10.0,step = 0.1)
-    yl = st.slider("Y Coordinate Lower", 200.0, 492.0, 10.0,step = 0.1)
-    zl = st.slider("Z Coordinate Lower", -200.0, -0.92, 10.0,step = 0.1)
+    xl = st.slider("X Coordinate Lower", 1299.0, 1601.0, step = 0.1)
+    yl = st.slider("Y Coordinate Lower", 200.0, 492.0, step = 0.1)
+    zl = st.slider("Z Coordinate Lower", -200.0, -0.92, step = 0.1)
 
 with col3:
     st.header("3D Suspension Geometry")
