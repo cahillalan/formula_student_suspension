@@ -61,9 +61,9 @@ with col3:
             yaxis_title="Y Coordinate (mm)",
             zaxis_title="Z Coordinate (mm)",
 
-            xaxis=dict(range=[-5, 30]),
-            yaxis=dict(range=[-5, 30]),
-            zaxis=dict(range=[-5, 30]),
+            xaxis=dict(range=[1290, 1610]),
+            yaxis=dict(range=[190, 500]),
+            zaxis=dict(range=[-210, 410]),
 
             aspectmode="cube"
         ),
